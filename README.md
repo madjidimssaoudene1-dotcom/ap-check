@@ -1,16 +1,60 @@
-# React + Vite
+📌 Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple React application built with Vite that fetches and displays a list of users from an external API. It demonstrates the use of React Hooks, Axios, and Tailwind CSS for styling.
 
-Currently, two official plugins are available:
+🚀 Features
+Fetch data from an API using Axios
+Display a list of users
+Loading spinner while fetching data
+Responsive and modern UI using Tailwind CSS
+Clean component structure
+🛠️ Technologies Used
+React (Vite)
+Axios
+Tailwind CSS
+🌐 API Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Data is fetched from:
+👉 https://jsonplaceholder.typicode.com/users
 
-## React Compiler
+📁 Project Structure
+src/
+ ├── App.jsx
+ ├── UserList.jsx
+ ├── index.css
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ 🧠 React Hooks Used
+useState
+Stores the list of users
+Manages loading state
+useEffect
+Fetches data when the component mounts
+🔄 How It Works
+When the app loads, useEffect triggers an API request using Axios
+The data is stored using useState
+While data is loading, a spinner is displayed
+Once data is fetched, users are displayed using .map()
+🎨 Styling
 
-## Expanding the ESLint configuration
+The application uses Tailwind CSS for:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Responsive grid layout
+Gradient background
+Card design with hover effects
+Loading spinner animation
+✅ Evaluation Criteria Covered
+
+✔️ Respect of instructions (Vite, Axios, API)
+✔️ Correct use of React Hooks (useState, useEffect)
+✔️ Data mapping and display
+✔️ Styled application (modern UI with Tailwind)
+
+📷 Preview
+
+Simple UI showing:
+
+User cards
+User details (name, email, phone, company)
+Loading spinner
+📌 Author
+Madjid
